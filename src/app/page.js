@@ -7,8 +7,8 @@ const features = [
   ['In VR', 'Alerts also show up in XSOverlay and OVR Toolkit.'],
   ['Read aloud', 'Lantern can read alerts out loud, and you can pick a sound for each type.'],
   ['Reports', 'Report someone with notes and evidence. Staff look at every report before anyone gets listed.'],
-  ['New and alt accounts', 'Very new accounts and likely alts are marked in the player list.'],
   ['Configurable', 'Turn popups, sounds and VR overlays on or off, and pick which events get read aloud. Voice, speed and volume are adjustable.'],
+  ['Windows and Linux', 'Lantern runs on Windows and Linux, with an installer for Windows and AppImage and .deb builds for Linux.'],
 ]
 
 const steps = [

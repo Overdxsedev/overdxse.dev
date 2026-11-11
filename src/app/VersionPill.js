@@ -1,7 +1,7 @@
 'use client'
 import { useEffect, useState } from 'react'
 
-const FALLBACK = '1.1.0'
+const FALLBACK = '1.2.1'
 
 export default function VersionPill() {
   const [version, setVersion] = useState(FALLBACK)
