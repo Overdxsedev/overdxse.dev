@@ -1,4 +1,5 @@
 import './globals.css'
+import Footer from './Footer'
 
 export const metadata = {
   metadataBase: new URL('https://overdxse.dev'),
@@ -11,7 +12,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        <Footer />
+      </body>
     </html>
   )
 }

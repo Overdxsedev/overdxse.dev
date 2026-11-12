@@ -70,7 +70,6 @@ export default function Home() {
         <a className="btn" href={DISCORD} {...ext}>Join the Discord</a>
       </section>
 
-      <footer className="wrap foot">by overdxse.dev · <a href="https://discord.com/users/521781080802590750" {...ext}>Contact me on Discord</a></footer>
     </main>
   )
 }
