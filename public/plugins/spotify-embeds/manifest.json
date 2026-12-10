@@ -1,0 +1,15 @@
+{
+  "name": "Spotify Embeds",
+  "description": "Fixes Spotify embeds on Discord mobile: restores missing embeds with artwork, artist and length, and opens an in-app Spotify player when you tap a link, like desktop Discord.",
+  "authors": [
+    {
+      "name": "overdxse.dev"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_headphone"
+  },
+  "version": "1.0.0",
+  "hash": "39c06586e2624b1c52a2727bd40212fb8d258bbbeb2a520928de3ec2c1c08c19"
+}
