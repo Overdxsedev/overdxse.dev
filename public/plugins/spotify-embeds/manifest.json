@@ -1,6 +1,6 @@
 {
   "name": "Spotify Embeds",
-  "description": "Fixes Spotify embeds on Discord mobile: restores missing embeds with artwork, artist and length, and opens an in-app Spotify player when you tap a link, like desktop Discord.",
+  "description": "Fixes Spotify embeds on Discord mobile like desktop Discord: replaces Discord's static embed with artwork, artist and length, adds an inline 30 second preview player, and opens the full Spotify player on tap or long press.",
   "authors": [
     {
       "name": "overdxse.dev"
@@ -10,6 +10,6 @@
   "vendetta": {
     "icon": "ic_headphone"
   },
-  "version": "1.0.0",
-  "hash": "39c06586e2624b1c52a2727bd40212fb8d258bbbeb2a520928de3ec2c1c08c19"
+  "version": "1.1.0",
+  "hash": "9b038b4605ccdde0500756ff5327dfb2172a0236dc03f56e8b474fd585b9ff63"
 }
